@@ -17,6 +17,33 @@ Each HTTP request consists of an HTTP Method and an endpoint. Throughout the doc
 ` {METHOD} https://donorbox.org/{endpoint} `
 
 All the API calls will need a basic authentication, you need to send a username which is your organization email and a password which is your API KEY.
+### Campaigns
+
+Get information for all your campaigns.
+
+` {GET} https://donorbox.org//api/v1/campaigns`
+
+Output:
+
+```json
+[
+  {
+    "id":1,
+    "name":"Donorbox New Campaign",
+    "slug":"donorbox-new-campaign",
+    "currency":"usd",
+    "created_at":"2017-10-20T22:30:55.620Z",
+    "updated_at":"2017-10-20T22:30:55.620Z",
+    "goal_amt":"10000.0",
+    "formatted_goal_amount":"$1,0000",
+    "total_raised":"2000.0",
+    "formatted_total_raised":"$2000",
+    "donations_count":66
+  }
+]
+```
+
+
 
 ### Donations
 
@@ -108,33 +135,3 @@ Output:
   }
 ]
 ```
-
-### Campaigns
-
-Get information for all your campaigns.
-
-` {GET} https://donorbox.org//api/v1/campaigns`
-
-Output:
-
-```json
-[
-  {
-    "id":1,
-    "name":"Donorbox New Campaign",
-    "slug":"donorbox-new-campaign",
-    "currency":"usd",
-    "created_at":"2017-10-20T22:30:55.620Z",
-    "updated_at":"2017-10-20T22:30:55.620Z",
-    "goal_amt":"10000.0",
-    "formatted_goal_amount":"$1,0000",
-    "total_raised":"2000.0",
-    "formatted_total_raised":"$2000",
-    "donations_count":66
-  }
-]
-```
-
-
-
-
