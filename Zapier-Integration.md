@@ -2,6 +2,8 @@
 
 ## Configure your Zaps
 
+Get your invitation at: **https://zapier.com/developer/invite/83254/aa4115a8d91d58757afee99e9b6ca5e1/**
+
 You can create a Zap to trigger Donorbox events to other applications to perform some action on their platform while utilizing the data from Donorbox. If you are already login in Zapier.com to create a Zap click **Make a Zap** on the top navigation bar.
 
 [[images/make_a_zap.png]]
