@@ -1,4 +1,4 @@
-# Donorbox Zapier Integration with Slack
+# Donorbox Zapier Integration
 
 ## Configure your Zaps
 
