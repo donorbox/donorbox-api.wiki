@@ -32,7 +32,7 @@ In the **Choose Trigger** step, select the any of the triggers that you need and
 
 After you have selected your trigger, connect your Zapier account to Donorbor. Click **Connect an Account** to open authentication popup asking, Allow Zapier to access your Donorbox Account?. 
 
-Authenticate with your organization email as username and api key as password.
+Authenticate with your organization email as username and **api key** as password.
 
 [[images/connect_account.png]]
 
