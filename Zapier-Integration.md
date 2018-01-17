@@ -6,6 +6,8 @@ Youâ€™ll need a API KEY to integrate Donorbox with Zapier. To create a key, youâ
 
 ![api-key](images/dbox_zap_02_api_key.png)
 
+<img src="images/dbox_zap_02_api_key.png" width="600">
+
 **Copy the generated API key** to some place safe as this key will only be **shown once for security** reasons.
 
 ![donorbox api](https://github.com/donorbox/donorbox/wiki/images/zapier/dbox_zap_03_api_key.png)
@@ -61,4 +63,3 @@ Name your Zap and Turn your Zap On to make it Live.
 ![](https://github.com/donorbox/donorbox/wiki/images/zapier/dbox_zap_20_zap_name_live.png)
 
 Finally make a donation on Donorbox and verify the Zapier and Zap in Action, i.e. see its data being passed to the Action App(in this case slack).
-
