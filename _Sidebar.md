@@ -1,2 +1,2 @@
 ## Zapier
-* [[Integrate with Zapier]]
+* [[Zapier Integration]]
