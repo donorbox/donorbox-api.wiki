@@ -1,5 +1,7 @@
 If you ever run into a problem connecting to Zapier. Here is a list of frequently appearing errors and how to solve them.
 
+# Error 401
+
 Error 401 refers to a failure to connect Donorbox with Zapier due to a wrong password. You will be getting is screen: 
 
 [[images/zapier_error_401.png]]
