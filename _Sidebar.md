@@ -1,4 +1,4 @@
-## Donorbox API
+## API
 * [[Home]]
 * [[Endpoints]]
 * [[Filters]]
