@@ -72,6 +72,38 @@ Output:
     "id": 1,
     "status": "paid",
     "donation_type": "stripe",
+    "donati[ 
+  {
+    "campaign": {
+        "id": 1,
+        "name": "Donorbox Campaign"
+    },
+    "donor": {
+        "id": 59,
+        "name": "John Doe",
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "johndoeemail@hotmail.com",
+        "address":"123 6th St. Melbourne, FL 32904",
+        "city":"Melbourne",
+        "state":"FL",
+        "zip_code": "32904",
+        "country":"USA",
+        "employer":null,
+        "occupation":null
+    },
+    "amount": "100.0",
+    "formatted_amount": "$100",
+    "converted_amount": "100.0",
+    "formatted_converted_amount": "$100",
+    "recurring": false,
+    "first_recurring_donation": false,
+    "amount_refunded": "0.0",
+    "formatted_amount_refunded": "$0",
+    "stripe_charge_id": "ch_1BF94aBku99FiTp3uJM5mSKw",
+    "id": 1,
+    "status": "paid",
+    "donation_type": "stripe",
     "donation_date": "2017-12-21T17:54:13.432Z",
     "anonymous_donation": false,
     "gift_aid": false,
