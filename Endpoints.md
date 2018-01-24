@@ -42,18 +42,16 @@ Output:
 ```json
 [ 
   {
-    "campaign":
-      {
+    "campaign": {
         "id": 1,
-        "name":"Donorbox Campaign"
-      },
-    "donor":
-      {
-        "id":1,
-        "name":"John Doe",
-        "first_name":"John",
-        "last_name":"Doe",
-        "email":"johndoe@gmail.com",
+        "name": "Donorbox Campaign"
+    },
+    "donor": {
+        "id": 59,
+        "name": "John Doe",
+        "first_name": "John",
+        "last_name": "Doe",
+        "email": "johndoeemail@hotmail.com",
         "address":"123 6th St. Melbourne, FL 32904",
         "city":"Melbourne",
         "state":"FL",
@@ -61,25 +59,28 @@ Output:
         "country":"USA",
         "employer":null,
         "occupation":null
-      },
-    "amount":"100.0",
-    "formatted_amount":"$100",
-    "recurring":false,
-    "first_recurring_donation":false,
-    "amount_refunded":"0.0",
-    "formatted_amount_refunded":"$0",
-    "stripe_charge_id":"ch_1BF94aBku99FiTp3uJM5mSKw",
-    "id":1,
-    "status":"paid",
-    "donation_type":"stripe",
-    "donation_date":"2017-10-20T22:34:35.656Z",
-    "anonymous_donation":false,
-    "gift_aid":false,
-    "comment":"thanks",
-    "donating_company":null,
-    "currency":"USD",
-    "processing_fee":"0.59",
-    "formatted_processing_fee":"$0.59",
+    },
+    "amount": "100.0",
+    "formatted_amount": "$100",
+    "converted_amount": "100.0",
+    "formatted_converted_amount": "$100",
+    "recurring": false,
+    "first_recurring_donation": false,
+    "amount_refunded": "0.0",
+    "formatted_amount_refunded": "$0",
+    "stripe_charge_id": "ch_1BF94aBku99FiTp3uJM5mSKw",
+    "id": 1,
+    "status": "paid",
+    "donation_type": "stripe",
+    "donation_date": "2017-12-21T17:54:13.432Z",
+    "anonymous_donation": false,
+    "gift_aid": false,
+    "comment": "thanks",
+    "donating_company": null,
+    "currency": "USD",
+    "converted_currency": "USD",
+    "processing_fee": 0.59,
+    "formatted_processing_fee": "$0.59",
     "questions": [
         {
           "question_type": "radiobutton",
@@ -101,7 +102,7 @@ Output:
           "question": "Would you like to showcase your donation",
           "answer": "Yes"
          }
-      ]
+    ]
   }
 ]
 ```
