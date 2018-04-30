@@ -9,11 +9,12 @@ Youâ€™ll need a API KEY to integrate Donorbox with Zapier. To create a key, youâ
 
 **Copy the generated API key** to some place safe as this key will only be **shown once for security** reasons.
 
-![donorbox api](https://github.com/donorbox/donorbox/wiki/images/zapier/dbox_zap_03_api_key.png)
+![donorbox api](images/copy_api_key.png)
+
+Please be aware that the **API & Zapier Integration** has a costs of $17/month
 
 ## Configure your Zaps
 
-Get your invitation at: **https://zapier.com/developer/invite/83254/aa4115a8d91d58757afee99e9b6ca5e1/**
 
 You can create a Zap to trigger Donorbox events to other applications to perform some action on their platform while utilizing the data from Donorbox. If you are already login in Zapier.com to create a Zap click **Make a Zap** on the top navigation bar.
 
