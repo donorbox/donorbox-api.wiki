@@ -6,12 +6,12 @@ Youâ€™ll need a API KEY to integrate Donorbox with Zapier. To create a key, youâ
 
 **Note: Access to the Donorbox API requires a $17/month plan. Additionally, Zapier is a third-party tool and may require a separate paid plan depending on your usage. If your Donorbox billing is suspended, data will not be sent to Zapier. Please contact [support@donorbox.org](mailto:support@donorbox.org) if you're having issues with your Donorbox triggers in your Zaps.**
 
-![api-key](images/dbox_zap_02_api_key.png)
+<img width="730" height="683" alt="image" src="https://github.com/user-attachments/assets/6153ecbb-87cb-4a39-acd1-295a33f5b18a" />
 
 
 **Copy the generated API key** to some place safe as this key will only be **shown once for security** reasons.
 
-![donorbox api](images/copy_api_key.png)
+<img width="731" height="307" src="https://github.com/user-attachments/assets/08a7c52d-a70a-4a1d-8168-fab90de005c8" />
 
 Please be aware that the **API & Zapier Integration** has a costs of $17/month
 
